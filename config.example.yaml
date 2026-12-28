@@ -1,0 +1,40 @@
+# Example configuration for draft-monthly-product-email-for-non-technical-stakeholders-jira.
+# Copy this file, rename it, and replace every example value.
+# Keep private project keys and internal URLs out of public repositories.
+
+email_language: en
+shortlist_language: en
+
+# Sections appear in this order. Omit empty sections from the sending copy.
+sections:
+  - name: Example News
+    platforms:
+      - Web
+      - iOS App
+      - Android App
+  - name: Example Magazine
+    platforms:
+      - Web
+  - name: Shared editorial tools
+    platforms:
+      - CMS
+
+# Discovery hints only. A project key does not prove product scope.
+issue_tracker:
+  type: jira
+  projects:
+    - EXAMPLE
+  release_links: []
+
+terminology:
+  issue_label: JIRA
+  avoid_terms: []
+
+review:
+  keep_source_links_in_sending_copy: true
+  require_owner_selection_before_drafting: true
+  silence_means_approval: false
+
+contributors:
+  # - section: Example Magazine
+  #   owner: "[name or team]"
