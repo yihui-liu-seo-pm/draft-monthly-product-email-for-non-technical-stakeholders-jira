@@ -63,13 +63,13 @@ README.md
 SKILL.md
 config.example.yaml
 LICENSE
-examples/
-tests/
+examples/synthetic-media-month.md
+tests/README.md
 ```
 
 ## Status
 
-Version 0.1. The workflow is based on a real monthly product-email process, generalised with synthetic examples. Examples and behavioural tests are being added before a 1.0 release.
+Version 0.1. The workflow is based on a real monthly product-email process, generalised with synthetic data. A worked media-company example and behavioural tests with explicit ground truth are included; broader test coverage and cross-agent runs are still needed before a 1.0 release.
 
 ## Licence
 

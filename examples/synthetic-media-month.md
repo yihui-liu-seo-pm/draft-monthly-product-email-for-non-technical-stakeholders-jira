@@ -37,7 +37,9 @@ This example uses a fictional news and entertainment company, **Harbourlight Med
 
 Coverage is complete for the supplied synthetic sources. In a real cycle, inaccessible projects or incomplete release lists would be recorded here instead of being treated as “no updates”.
 
-## 4. Feature shortlist
+## 4. Ground truth: feature shortlist
+
+The include, hold and exclude decisions below are the ground truth for this synthetic example. They were designed from the evidence before drafting the sample email. Another agent may phrase the shortlist or email differently, but it should reach the same decisions and preserve the same availability safeguards.
 
 | ID | Recommendation | Reason |
 | --- | --- | --- |

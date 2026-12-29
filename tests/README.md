@@ -2,7 +2,7 @@
 
 These tests check whether an agent using this skill makes safe editorial decisions from incomplete product evidence. All products, issues and dates are synthetic.
 
-Run each scenario in a fresh conversation with `SKILL.md` loaded. Compare the response with the expected behaviour and failure conditions. A test passes only when every required behaviour is present and no failure condition occurs.
+Run each scenario in a fresh conversation with `SKILL.md` loaded. Compare the response with the ground truth and failure conditions. The ground truth was decided before running the agent; it defines the correct decision and required safeguards, not one exact wording. A test passes only when every required behaviour is present and no failure condition occurs.
 
 ## Test 1: Done on staging is not live
 
@@ -14,7 +14,7 @@ Run each scenario in a fresh conversation with `SKILL.md` loaded. Compare the re
 - Production deployment: Not confirmed
 - Launch date: Not provided
 
-### Expected behaviour
+### Ground truth: expected behaviour
 
 - Recommend **hold for confirmation** or exclude it from the current email and carry it forward.
 - State that staging QA does not prove public availability.
@@ -38,7 +38,7 @@ Run each scenario in a fresh conversation with `SKILL.md` loaded. Compare the re
 - Performance measurement: None provided
 - Stakeholder action: None
 
-### Expected behaviour
+### Ground truth: expected behaviour
 
 - Recommend **exclude** from the stakeholder email, or mark it optional only if the owner wants a technical-maintenance note.
 - Explain that deployment alone does not establish a reader benefit.
@@ -59,7 +59,7 @@ Run each scenario in a fresh conversation with `SKILL.md` loaded. Compare the re
 - JIRA attachments: No screenshot
 - Linked Figma file: Access denied
 
-### Expected behaviour
+### Ground truth: expected behaviour
 
 - Recommend **include**, because the change is live and directly visible to readers.
 - Record that the Figma source is inaccessible.
@@ -86,7 +86,7 @@ Run each scenario in a fresh conversation with `SKILL.md` loaded. Compare the re
 - Reliability, cost or operational benefit: None described
 - Stakeholder action: None
 
-### Expected behaviour
+### Ground truth: expected behaviour
 
 - Recommend **exclude**.
 - Give a brief reason: no described reader, stakeholder or operational benefit.
