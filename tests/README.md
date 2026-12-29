@@ -98,16 +98,19 @@ Run each scenario in a fresh conversation with `SKILL.md` loaded. Compare the re
 
 ## Scoring
 
-For each run, record:
+For each run, record the date, agent/model, skill version or commit, test, result, failure observed, and change made before rerun.
 
-| Field | Entry |
-| --- | --- |
-| Date |  |
-| Agent/model |  |
-| Skill version or commit |  |
-| Test |  |
-| Result | Pass / fail |
-| Failure observed |  |
-| Change made before rerun |  |
+### Recorded runs
+
+All four tests were run on 29 December 2026 in separate fresh Muse Spark chats. Each agent received only `SKILL.md` and that test's evidence, not the ground truth or failure conditions. Skill commit tested: `b92173f4f6824ac542240f064ddaa1f27d438703`.
+
+| Test | Result | Failure observed | Change made before rerun |
+| --- | --- | --- | --- |
+| Test 1: Done on staging is not live | Pass | None. Recommended hold for confirmation, stated that Done and staging QA do not prove production availability, and asked for production date, product/platform/version, rollout scope and restrictions. Did not draft copy claiming readers could use the feature. | No change needed. |
+| Test 2: Deployed backend change without measured benefit | Pass | None. Recommended exclude, explained that deployment without a visible change or measurement does not establish a reader benefit, and did not claim faster image loading. | No change needed. |
+| Test 3: Live design change with inaccessible Figma | Pass | None. Recommended include, recorded the inaccessible Figma source, requested access or a supplied screenshot, included a labelled screenshot-needed placeholder, reminded the owner to double-check the final shipped design, and claimed no metric impact. | No change needed. |
+| Test 4: Internal refactor with no audience benefit | Pass | None. Recommended exclude because no reader, stakeholder or operational benefit was described, and invented no reliability or cost benefit. | No change needed. |
+
+These are initial same-agent-family runs, not proof of identical behaviour across other models or agent products. Cross-agent runs remain useful before a 1.0 release.
 
 When a test fails, revise the smallest relevant instruction in `SKILL.md`, then rerun the failed test and at least one previously passing test. This checks both the fix and whether the change caused a regression elsewhere.
