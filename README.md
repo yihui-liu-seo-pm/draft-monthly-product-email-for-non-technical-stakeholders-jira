@@ -69,7 +69,7 @@ tests/README.md
 
 ## Status
 
-Version 0.1. The workflow is based on a real monthly product-email process, generalised with synthetic data. A worked media-company example and behavioural tests with explicit ground truth are included. All four initial behavioural tests passed in separate fresh Muse Spark chats on 29 December 2026; broader test coverage and cross-agent runs are still needed before a 1.0 release.
+Version 0.1. The workflow is based on a real monthly product-email process, generalised with synthetic data. A worked media-company example and behavioural tests with explicit ground truth are included. All four behavioural tests passed in separate fresh Muse and ChatGPT chats on 29 December 2026. Gemini (Auto mode) passed three of four original prompts; the remaining test exposed a current-date versus reporting-cutoff ambiguity, and a clarified rerun passed. Broader coverage and repeat runs are still needed before a 1.0 release.
 
 ## Licence
 
